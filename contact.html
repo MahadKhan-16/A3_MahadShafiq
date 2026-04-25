@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Awaab Anwar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body>
+    <!-- Parallax Canvas -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <header class="header">
+        <div class="logo">AWAAB</div>
+        <nav class="nav-links">
+            <a href="index.html#services" class="interactive-element">Services</a>
+            <a href="about.html" class="interactive-element">About Us</a>
+            <a href="index.html#portfolio" class="interactive-element">Portfolio</a>
+            <a href="career.html" class="interactive-element">Career</a>
+            <a href="contact.html" class="btn btn-nav interactive-element">Book Appointment</a>
+            <button id="voice-toggle" class="interactive-element voice-toggle-btn" title="Toggle Voice Assistant">
+                <i data-feather="volume-x" id="voice-icon"></i>
+            </button>
+        </nav>
+    </header>
+
+    <main style="padding-top: 120px; min-height: 80vh; display: flex; align-items: center; justify-content: center;">
+        <section class="section-padding" style="width: 100%; max-width: 600px; text-align: center;">
+            <div class="section-header" style="margin-bottom: 40px;">
+                <h1 style="font-size: clamp(36px, 5vw, 64px); margin-bottom: 24px;">Let's Talk</h1>
+                <div style="width: 60px; height: 4px; background: linear-gradient(135deg, var(--accent-cyan) 0%, var(--accent-blue) 100%); margin: 0 auto;"></div>
+            </div>
+            
+            <div class="voice-box" style="background: rgba(26, 31, 58, 0.6); backdrop-filter: blur(20px); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 24px; padding: 50px; box-shadow: 0 10px 40px rgba(0,0,0,0.5); display: flex; flex-direction: column; gap: 30px;">
+                <p style="font-size: 1.2rem; color: var(--text-secondary);">
+                    Ready to elevate your digital presence or need expert advice? Reach out to me directly below.
+                </p>
+                
+                <a href="https://wa.me/923156205263" target="_blank" class="btn btn-primary interactive-element" style="display: flex; gap: 10px; font-size: 18px; padding: 15px 30px;">
+                    <i data-feather="message-circle"></i> WhatsApp Me (03156205263)
+                </a>
+                
+                <a href="mailto:247371@students.au.edu.pk" class="btn btn-secondary interactive-element" style="display: flex; gap: 10px; font-size: 18px; padding: 15px 30px;">
+                    <i data-feather="mail"></i> 247371@students.au.edu.pk
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-col brand-col">
+                <div class="logo">AWAAB</div>
+                <p>Creating immersive digital experiences for forward-thinking brands.</p>
+                <div class="social-links">
+                    <a href="#" class="social-icon interactive-element"><i data-feather="twitter"></i></a>
+                    <a href="#" class="social-icon interactive-element"><i data-feather="linkedin"></i></a>
+                    <a href="https://github.com/Awaab21" target="_blank" class="social-icon interactive-element"><i data-feather="github"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Services</h3>
+                <a href="index.html#services" class="interactive-element">Web Development</a>
+                <a href="index.html#services" class="interactive-element">Mobile Apps</a>
+                <a href="index.html#services" class="interactive-element">Forex Trading</a>
+            </div>
+            <div class="footer-col">
+                <h3>Company</h3>
+                <a href="about.html" class="interactive-element">About Me</a>
+                <a href="career.html" class="interactive-element">Careers</a>
+                <a href="blog.html" class="interactive-element">Blog</a>
+                <a href="index.html#portfolio" class="interactive-element">Portfolio</a>
+                <a href="contact.html" class="interactive-element">Contact</a>
+            </div>
+            <div class="footer-col">
+                <h3>Newsletter</h3>
+                <p>Subscribe to our newsletter for the latest insights.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email" required class="interactive-element">
+                    <button type="submit" class="btn btn-primary interactive-element"><i data-feather="arrow-right"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Awaab Anwar. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Awaab AI Chat Widget -->
+    <div id="ai-widget-container">
+        <div id="ai-chat-window" style="display: none;">
+            <div class="ai-chat-header">
+                <div style="display: flex; align-items: center; gap: 10px;">
+                    <div class="ai-avatar">AI</div>
+                    <div>
+                        <h4 style="margin: 0; font-size: 16px;">Awaab AI</h4>
+                        <p style="margin: 0; font-size: 12px; color: var(--accent-cyan);">Digital Twin Online</p>
+                    </div>
+                </div>
+                <button id="close-ai-chat" style="background: none; border: none; color: #fff; cursor: pointer; display: flex;"><i data-feather="x"></i></button>
+            </div>
+            <div id="ai-chat-messages">
+                <div class="ai-message bot-message">
+                    Hi! I’m Awaab’s AI assistant. Ask me every detail about his skill sets, his projects, and his technical expertise.
+                </div>
+            </div>
+            <div class="ai-chat-input-container">
+                <input type="text" id="ai-chat-input" placeholder="Ask me anything...">
+                <button id="ai-chat-send"><i data-feather="send"></i></button>
+            </div>
+        </div>
+        
+        <button id="ai-chat-bubble" class="interactive-element">
+            <i data-feather="message-square"></i>
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>

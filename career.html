@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Journey | Premium Service Brand</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body>
+    <!-- Parallax Canvas -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <header class="header">
+        <div class="logo">AWAAB</div>
+        <nav class="nav-links">
+            <a href="index.html#services" class="interactive-element">Services</a>
+            <a href="about.html" class="interactive-element">About Us</a>
+            <a href="index.html#portfolio" class="interactive-element">Portfolio</a>
+            <a href="career.html" class="interactive-element text-gradient">Career</a>
+            <a href="contact.html" class="btn btn-nav interactive-element">Book Appointment</a>
+            <button id="voice-toggle" class="interactive-element voice-toggle-btn" title="Toggle Voice Assistant">
+                <i data-feather="volume-x" id="voice-icon"></i>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section-padding" style="padding-top: 150px;">
+            <div class="section-header">
+                <h2>Career Journey & Academic Background</h2>
+                <p>A timeline of my professional growth, entrepreneurial ventures, and technical milestones.</p>
+            </div>
+
+            <!-- Career Timeline -->
+            <div class="timeline" id="career-timeline">
+                <div class="timeline-line"></div>
+                
+                <!-- Node 1 -->
+                <div class="timeline-item left scroll-animate">
+                    <div class="timeline-node"></div>
+                    <div class="timeline-content">
+                        <h3>1. B.S. in Computer Science</h3>
+                        <p style="color: var(--accent-cyan); margin-bottom: 10px; font-weight: 600;">Air University (Kharian)</p>
+                        <p>Focused on Software Engineering, Data Structures, and Advanced Calculus.</p>
+                    </div>
+                </div>
+
+                <!-- Node 2 -->
+                <div class="timeline-item right scroll-animate">
+                    <div class="timeline-node"></div>
+                    <div class="timeline-content">
+                        <h3>2. Founder & E-commerce Director</h3>
+                        <p style="color: var(--accent-cyan); margin-bottom: 10px; font-weight: 600;">Self-Employed (UK/Global Market)</p>
+                        <p>Scaled high-end furniture brands. Managed supply chains, digital marketing (GSO), and customer relations.</p>
+                    </div>
+                </div>
+
+                <!-- Node 3 -->
+                <div class="timeline-item left scroll-animate">
+                    <div class="timeline-node"></div>
+                    <div class="timeline-content">
+                        <h3>3. Full-Stack Software Developer</h3>
+                        <p style="color: var(--accent-cyan); margin-bottom: 10px; font-weight: 600;">Flutter, Dart, and C++ Development</p>
+                        <p>Engineered custom business solutions and academic software systems (e.g., HBL PSL Ticketing System).</p>
+                    </div>
+                </div>
+
+                <!-- Node 4 -->
+                <div class="timeline-item right scroll-animate">
+                    <div class="timeline-node"></div>
+                    <div class="timeline-content">
+                        <h3>4. Operational Manager</h3>
+                        <p style="color: var(--accent-cyan); margin-bottom: 10px; font-weight: 600;">Essex Luxe (UK)</p>
+                        <p>Managing end-to-end supply chain operations, coordinating with UK-based manufacturing units, and overseeing "White-Glove" logistics. Optimized internal workflows to reduce delivery lead times and maintained high-end quality control standards.</p>
+                    </div>
+                </div>
+
+                <!-- Node 5 -->
+                <div class="timeline-item left scroll-animate">
+                    <div class="timeline-node"></div>
+                    <div class="timeline-content special-glow">
+                        <h3>5. Financial Markets & Forex Trader</h3>
+                        <p style="color: var(--accent-magenta); margin-bottom: 10px; font-weight: 600;">Technical Analysis & Risk Management</p>
+                        <p>Analyzing global market trends using price action and liquidity concepts. Managing capital with a strict focus on risk-to-reward ratios and psychological discipline. Experience in navigating high-volatility environments to ensure consistent portfolio growth.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Skills Radar -->
+            <div class="skills-radar-container" style="max-width: 800px; margin: 80px auto 0; text-align: center;">
+                <h3 style="margin-bottom: 30px; font-size: 24px;">Core Competencies</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag interactive-element">Flutter</span>
+                    <span class="skill-tag interactive-element">Dart</span>
+                    <span class="skill-tag interactive-element">C++</span>
+                    <span class="skill-tag interactive-element">C#</span>
+                    <span class="skill-tag interactive-element">Shopify GSO</span>
+                    <span class="skill-tag interactive-element">Project Management</span>
+                </div>
+            </div>
+
+            <!-- Live Technical Metrics Dashboard -->
+            <div class="metrics-dashboard" style="margin-top: 100px; padding: 20px; max-width: 1200px; margin-left: auto; margin-right: auto;">
+                <div class="section-header" style="margin-bottom: 50px;">
+                    <h3 style="font-size: 32px;">Live Technical Metrics</h3>
+                    <p style="font-size: 16px; color: var(--accent-cyan); font-weight: 600; letter-spacing: 1px; text-transform: uppercase;">Real-time proficiency assessment based on project benchmarks</p>
+                </div>
+                <div class="metrics-grid">
+                    <!-- Card 1 -->
+                    <div class="metric-card interactive-element" data-skill="Architecture Efficiency" data-target="94">
+                        <div class="progress-ring-container">
+                            <svg class="progress-ring" width="120" height="120">
+                                <circle class="progress-ring__bg" stroke="rgba(255,255,255,0.05)" stroke-width="8" fill="transparent" r="52" cx="60" cy="60"/>
+                                <circle class="progress-ring__circle" stroke="var(--accent-cyan)" stroke-width="8" fill="transparent" r="52" cx="60" cy="60"/>
+                            </svg>
+                            <div class="metric-number">0<span class="metric-percent">%</span></div>
+                        </div>
+                        <h4 class="metric-title">Architecture Efficiency</h4>
+                        <p class="metric-subtitle">C++ / Dart</p>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="metric-card interactive-element" data-skill="Rendering Speed" data-target="97">
+                        <div class="progress-ring-container">
+                            <svg class="progress-ring" width="120" height="120">
+                                <circle class="progress-ring__bg" stroke="rgba(255,255,255,0.05)" stroke-width="8" fill="transparent" r="52" cx="60" cy="60"/>
+                                <circle class="progress-ring__circle" stroke="var(--accent-magenta)" stroke-width="8" fill="transparent" r="52" cx="60" cy="60"/>
+                            </svg>
+                            <div class="metric-number">0<span class="metric-percent">%</span></div>
+                        </div>
+                        <h4 class="metric-title">Rendering Speed</h4>
+                        <p class="metric-subtitle">UI/UX Performance / Flutter</p>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="metric-card interactive-element" data-skill="Computational Optimization" data-target="91">
+                        <div class="progress-ring-container">
+                            <svg class="progress-ring" width="120" height="120">
+                                <circle class="progress-ring__bg" stroke="rgba(255,255,255,0.05)" stroke-width="8" fill="transparent" r="52" cx="60" cy="60"/>
+                                <circle class="progress-ring__circle" stroke="var(--accent-blue)" stroke-width="8" fill="transparent" r="52" cx="60" cy="60"/>
+                            </svg>
+                            <div class="metric-number">0<span class="metric-percent">%</span></div>
+                        </div>
+                        <h4 class="metric-title">Computational Optimization</h4>
+                        <p class="metric-subtitle">Logic & Algorithm Design</p>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="metric-card interactive-element" data-skill="Data-Driven Insights" data-target="89">
+                        <div class="progress-ring-container">
+                            <svg class="progress-ring" width="120" height="120">
+                                <circle class="progress-ring__bg" stroke="rgba(255,255,255,0.05)" stroke-width="8" fill="transparent" r="52" cx="60" cy="60"/>
+                                <circle class="progress-ring__circle" stroke="#00ffff" stroke-width="8" fill="transparent" r="52" cx="60" cy="60"/>
+                            </svg>
+                            <div class="metric-number">0<span class="metric-percent">%</span></div>
+                        </div>
+                        <h4 class="metric-title">Data-Driven Insights</h4>
+                        <p class="metric-subtitle">Analytical Strategy (GSO)</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-col brand-col">
+                <div class="logo">AWAAB</div>
+                <p>Creating immersive digital experiences for forward-thinking brands.</p>
+                <div class="social-links">
+                    <a href="#" class="social-icon interactive-element"><i data-feather="twitter"></i></a>
+                    <a href="#" class="social-icon interactive-element"><i data-feather="linkedin"></i></a>
+                    <a href="https://github.com/Awaab21" target="_blank" class="social-icon interactive-element"><i data-feather="github"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Services</h4>
+                <a href="index.html#services" class="interactive-element">Web Development</a>
+                <a href="index.html#services" class="interactive-element">UI/UX Design</a>
+                <a href="index.html#services" class="interactive-element">App Development</a>
+                <a href="index.html#services" class="interactive-element">E-commerce</a>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <a href="about.html" class="interactive-element">About Me</a>
+                <a href="career.html" class="interactive-element text-gradient">Careers</a>
+                <a href="blog.html" class="interactive-element">Blog</a>
+                <a href="contact.html" class="interactive-element">Contact</a>
+            </div>
+            <div class="footer-col">
+                <h4>Newsletter</h4>
+                <p>Subscribe for digital insights.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your email address">
+                    <button type="submit" class="btn btn-primary interactive-element"><i data-feather="arrow-right"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Awaab Anwar. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Awaab AI Chat Widget -->
+    <div id="ai-widget-container">
+        <div id="ai-chat-window" style="display: none;">
+            <div class="ai-chat-header">
+                <div style="display: flex; align-items: center; gap: 10px;">
+                    <div class="ai-avatar">AI</div>
+                    <div>
+                        <h4 style="margin: 0; font-size: 16px;">Awaab AI</h4>
+                        <p style="margin: 0; font-size: 12px; color: var(--accent-cyan);">Digital Twin Online</p>
+                    </div>
+                </div>
+                <button id="close-ai-chat" style="background: none; border: none; color: #fff; cursor: pointer; display: flex;"><i data-feather="x"></i></button>
+            </div>
+            <div id="ai-chat-messages">
+                <div class="ai-message bot-message">
+                    Hi! I’m Awaab’s AI assistant. Ask me every detail about his skill sets, his projects, and his technical expertise.
+                </div>
+            </div>
+            <div class="ai-chat-input-container">
+                <input type="text" id="ai-chat-input" placeholder="Ask me anything...">
+                <button id="ai-chat-send"><i data-feather="send"></i></button>
+            </div>
+        </div>
+        
+        <button id="ai-chat-bubble" class="interactive-element">
+            <i data-feather="message-square"></i>
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>

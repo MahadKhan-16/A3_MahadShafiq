@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Awaab Anwar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body>
+    <!-- Parallax Canvas -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <header class="header">
+        <div class="logo">AWAAB</div>
+        <nav class="nav-links">
+            <a href="index.html#services" class="interactive-element">Services</a>
+            <a href="about.html" class="interactive-element text-gradient">About Us</a>
+            <a href="index.html#portfolio" class="interactive-element">Portfolio</a>
+            <a href="career.html" class="interactive-element">Career</a>
+            <a href="contact.html" class="btn btn-nav interactive-element">Book Appointment</a>
+            <button id="voice-toggle" class="interactive-element voice-toggle-btn" title="Toggle Voice Assistant">
+                <i data-feather="volume-x" id="voice-icon"></i>
+            </button>
+        </nav>
+    </header>
+
+    <main style="padding-top: 120px; min-height: 80vh; display: flex; align-items: center;">
+        <section class="section-padding" style="max-width: 900px; margin: 0 auto; text-align: center;">
+            <div class="section-header" style="margin-bottom: 40px;">
+                <h1 style="font-size: clamp(36px, 5vw, 64px); margin-bottom: 24px;">About Me</h1>
+                <div style="width: 60px; height: 4px; background: linear-gradient(135deg, var(--accent-cyan) 0%, var(--accent-blue) 100%); margin: 0 auto;"></div>
+            </div>
+            
+            <div class="voice-box" style="background: rgba(26, 31, 58, 0.6); backdrop-filter: blur(20px); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 24px; padding: 50px; box-shadow: 0 10px 40px rgba(0,0,0,0.5);">
+                <p style="font-size: 1.2rem; line-height: 1.8; color: var(--text-secondary); text-align: left; margin-bottom: 20px;">
+                    I am a Computer Science student and dedicated developer with a passion for building scalable digital solutions. Beyond writing code, I am an active entrepreneur who has successfully launched and managed international e-commerce ventures.
+                </p>
+                <p style="font-size: 1.2rem; line-height: 1.8; color: var(--text-secondary); text-align: left;">
+                    By combining my technical expertise in Flutter, C#, and C++ with real-world business operations, I bridge the gap between complex backend logic and high-growth commercial strategies. My goal is to create high-performance software that solves practical problems and drives business efficiency.
+                </p>
+                
+                <div style="margin-top: 40px; display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+                    <div style="padding: 10px 20px; background: rgba(0, 217, 255, 0.1); border: 1px solid var(--accent-cyan); border-radius: 99px; color: var(--accent-cyan);">Flutter</div>
+                    <div style="padding: 10px 20px; background: rgba(0, 217, 255, 0.1); border: 1px solid var(--accent-cyan); border-radius: 99px; color: var(--accent-cyan);">C#</div>
+                    <div style="padding: 10px 20px; background: rgba(0, 217, 255, 0.1); border: 1px solid var(--accent-cyan); border-radius: 99px; color: var(--accent-cyan);">C++</div>
+                    <div style="padding: 10px 20px; background: rgba(255, 0, 255, 0.1); border: 1px solid var(--accent-magenta); border-radius: 99px; color: var(--accent-magenta);">Forex Trading</div>
+                    <div style="padding: 10px 20px; background: rgba(0, 102, 255, 0.1); border: 1px solid var(--accent-blue); border-radius: 99px; color: var(--accent-blue);">E-commerce</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-col brand-col">
+                <div class="logo">AWAAB</div>
+                <p>Creating immersive digital experiences for forward-thinking brands.</p>
+                <div class="social-links">
+                    <a href="#" class="social-icon interactive-element"><i data-feather="twitter"></i></a>
+                    <a href="#" class="social-icon interactive-element"><i data-feather="linkedin"></i></a>
+                    <a href="https://github.com/Awaab21" target="_blank" class="social-icon interactive-element"><i data-feather="github"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Services</h3>
+                <a href="index.html#services" class="interactive-element">Web Development</a>
+                <a href="index.html#services" class="interactive-element">Mobile Apps</a>
+                <a href="index.html#services" class="interactive-element">Forex Trading</a>
+            </div>
+            <div class="footer-col">
+                <h3>Company</h3>
+                <a href="about.html" class="interactive-element">About Me</a>
+                <a href="career.html" class="interactive-element">Careers</a>
+                <a href="blog.html" class="interactive-element">Blog</a>
+                <a href="index.html#portfolio" class="interactive-element">Portfolio</a>
+                <a href="contact.html" class="interactive-element">Contact</a>
+            </div>
+            <div class="footer-col">
+                <h3>Newsletter</h3>
+                <p>Subscribe to our newsletter for the latest insights.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email" required class="interactive-element">
+                    <button type="submit" class="btn btn-primary interactive-element"><i data-feather="arrow-right"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Awaab Anwar. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Awaab AI Chat Widget -->
+    <div id="ai-widget-container">
+        <div id="ai-chat-window" style="display: none;">
+            <div class="ai-chat-header">
+                <div style="display: flex; align-items: center; gap: 10px;">
+                    <div class="ai-avatar">AI</div>
+                    <div>
+                        <h4 style="margin: 0; font-size: 16px;">Awaab AI</h4>
+                        <p style="margin: 0; font-size: 12px; color: var(--accent-cyan);">Digital Twin Online</p>
+                    </div>
+                </div>
+                <button id="close-ai-chat" style="background: none; border: none; color: #fff; cursor: pointer; display: flex;"><i data-feather="x"></i></button>
+            </div>
+            <div id="ai-chat-messages">
+                <div class="ai-message bot-message">
+                    Hi! I’m Awaab’s AI assistant. Ask me every detail about his skill sets, his projects, and his technical expertise.
+                </div>
+            </div>
+            <div class="ai-chat-input-container">
+                <input type="text" id="ai-chat-input" placeholder="Ask me anything...">
+                <button id="ai-chat-send"><i data-feather="send"></i></button>
+            </div>
+        </div>
+        
+        <button id="ai-chat-bubble" class="interactive-element">
+            <i data-feather="message-square"></i>
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>

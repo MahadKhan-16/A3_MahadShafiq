@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Discovery | Premium Service Brand</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body>
+    <!-- Parallax Canvas -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <header class="header">
+        <div class="logo">AWAAB</div>
+        <nav class="nav-links">
+            <a href="index.html#services" class="interactive-element">Services</a>
+            <a href="about.html" class="interactive-element">About Us</a>
+            <a href="index.html#portfolio" class="interactive-element">Portfolio</a>
+            <a href="career.html" class="interactive-element">Career</a>
+            <a href="contact.html" class="btn btn-nav interactive-element">Book Appointment</a>
+            <button id="voice-toggle" class="interactive-element voice-toggle-btn" title="Toggle Voice Assistant">
+                <i data-feather="volume-x" id="voice-icon"></i>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section-padding" style="padding-top: 150px;">
+            <div class="section-header">
+                <h2>Blog Discovery</h2>
+                <p>Insights on tech, e-commerce growth, and trading psychology.</p>
+            </div>
+
+            <!-- Blog Grid -->
+            <div class="blog-grid" style="max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; padding: 20px;">
+                
+                <!-- Blog Card 1 -->
+                <article class="blog-card interactive-element scroll-animate">
+                    <div class="blog-category" style="color: var(--accent-cyan); font-weight: 600; margin-bottom: 10px;">Tech Focus</div>
+                    <h3 class="blog-title" style="font-size: 24px; margin-bottom: 10px;">The Intersection of CS Logic and E-Commerce Growth</h3>
+                    <p class="blog-subtitle" style="font-style: italic; color: #a0a0a0; margin-bottom: 15px;">How my degree at the University of Essex is helping me scale Essex Luxe.</p>
+                    <div class="blog-excerpt" style="color: var(--text-secondary); line-height: 1.6;">
+                        A deep dive into how cross-platform development is helping UK brands scale faster with high-performance UI.
+                    </div>
+                    <div class="blog-full-content" style="display: none; color: var(--text-secondary); line-height: 1.6;">
+                        "Many people ask how Calculus or C++ helps in selling luxury beds. The answer is simple: Data & Logic. In my CS journey, I’ve learned that everything is a system. Scaling an e-commerce brand like Essex Luxe isn't just about pretty pictures; it’s about optimizing the 'backend' of the business—from supply chain algorithms to conversion rate optimization. By applying the same rigorous debugging I use in code to our marketing funnels, we’ve been able to identify leaks and maximize our ROI. Software development isn't just a skill; it’s a mindset that allows me to build businesses that are as robust as a well-written program."
+                    </div>
+                    <button class="btn btn-secondary read-more-btn" style="margin-top: 25px; width: 100%;">Read More</button>
+                </article>
+
+                <!-- Blog Card 2 -->
+                <article class="blog-card interactive-element scroll-animate">
+                    <div class="blog-category" style="color: var(--accent-magenta); font-weight: 600; margin-bottom: 10px;">Business Focus</div>
+                    <h3 class="blog-title" style="font-size: 24px; margin-bottom: 10px;">Moving Beyond SEO – The Era of Generative Search Optimization (GSO)</h3>
+                    <p class="blog-subtitle" style="font-style: italic; color: #a0a0a0; margin-bottom: 15px;">Why traditional keywords are dying and how AI is changing the UK furniture market.</p>
+                    <div class="blog-excerpt" style="color: var(--text-secondary); line-height: 1.6;">
+                        How Generative Search Optimization is changing the way customers find luxury furniture in 2026.
+                    </div>
+                    <div class="blog-full-content" style="display: none; color: var(--text-secondary); line-height: 1.6;">
+                        "Search is changing. With the rise of AI-driven search engines, traditional SEO is no longer enough. We are now in the age of GSO (Generative Search Optimization).<br><br>At Essex Luxe, we are pivoting our strategy to ensure our handcrafted beds aren't just found by keywords, but are recommended by AI models. This means focusing on 'context' rather than just 'content.' By structuring our data so that AI can understand the premium nature of our Naples Silver and Plush fabrics, we are staying ahead of the curve in the UK market. If your brand isn't optimized for generative search, you're already invisible."
+                    </div>
+                    <button class="btn btn-secondary read-more-btn" style="margin-top: 25px; width: 100%;">Read More</button>
+                </article>
+
+                <!-- Blog Card 3 -->
+                <article class="blog-card interactive-element scroll-animate">
+                    <div class="blog-category" style="color: var(--accent-blue); font-weight: 600; margin-bottom: 10px;">Personal Journey</div>
+                    <h3 class="blog-title" style="font-size: 24px; margin-bottom: 10px;">The Disciplined Trader – Risk Management in Forex and Business</h3>
+                    <p class="blog-subtitle" style="font-style: italic; color: #a0a0a0; margin-bottom: 15px;">How the psychology of trading helps me manage high-stakes operations.</p>
+                    <div class="blog-excerpt" style="color: var(--text-secondary); line-height: 1.6;">
+                        My personal experience managing University of Essex coursework while running operations at Essex Luxe.
+                    </div>
+                    <div class="blog-full-content" style="display: none; color: var(--text-secondary); line-height: 1.6;">
+                        "Forex trading is the ultimate test of psychological discipline. Managing capital in a volatile market is no different from managing a high-end furniture brand.<br><br>In trading, you learn that Risk Management is everything. You don't aim to be right 100% of the time; you aim to manage the downside. I apply this same philosophy to Essex Luxe. Whether it's expanding our manufacturing capacity or testing new marketing channels, I always analyze the Risk-to-Reward ratio. Trading has taught me to keep my emotions separate from my decisions—a skill that is invaluable when leading operations and making high-stakes business moves."
+                    </div>
+                    <button class="btn btn-secondary read-more-btn" style="margin-top: 25px; width: 100%;">Read More</button>
+                </article>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-col brand-col">
+                <div class="logo">AWAAB</div>
+                <p>Creating immersive digital experiences for forward-thinking brands.</p>
+                <div class="social-links">
+                    <a href="#" class="social-icon interactive-element"><i data-feather="twitter"></i></a>
+                    <a href="#" class="social-icon interactive-element"><i data-feather="linkedin"></i></a>
+                    <a href="https://github.com/Awaab21" target="_blank" class="social-icon interactive-element"><i data-feather="github"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Services</h4>
+                <a href="index.html#services" class="interactive-element">Web Development</a>
+                <a href="index.html#services" class="interactive-element">UI/UX Design</a>
+                <a href="index.html#services" class="interactive-element">App Development</a>
+                <a href="index.html#services" class="interactive-element">E-commerce</a>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <a href="about.html" class="interactive-element">About Me</a>
+                <a href="career.html" class="interactive-element">Careers</a>
+                <a href="blog.html" class="interactive-element text-gradient">Blog</a>
+                <a href="contact.html" class="interactive-element">Contact</a>
+            </div>
+            <div class="footer-col">
+                <h4>Newsletter</h4>
+                <p>Subscribe for digital insights.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your email address">
+                    <button type="submit" class="btn btn-primary interactive-element"><i data-feather="arrow-right"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Awaab Anwar. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Awaab AI Chat Widget -->
+    <div id="ai-widget-container">
+        <div id="ai-chat-window" style="display: none;">
+            <div class="ai-chat-header">
+                <div style="display: flex; align-items: center; gap: 10px;">
+                    <div class="ai-avatar">AI</div>
+                    <div>
+                        <h4 style="margin: 0; font-size: 16px;">Awaab AI</h4>
+                        <p style="margin: 0; font-size: 12px; color: var(--accent-cyan);">Digital Twin Online</p>
+                    </div>
+                </div>
+                <button id="close-ai-chat" style="background: none; border: none; color: #fff; cursor: pointer; display: flex;"><i data-feather="x"></i></button>
+            </div>
+            <div id="ai-chat-messages">
+                <div class="ai-message bot-message">
+                    Hi! I’m Awaab’s AI assistant. Ask me every detail about his skill sets, his projects, and his technical expertise.
+                </div>
+            </div>
+            <div class="ai-chat-input-container">
+                <input type="text" id="ai-chat-input" placeholder="Ask me anything...">
+                <button id="ai-chat-send"><i data-feather="send"></i></button>
+            </div>
+        </div>
+        
+        <button id="ai-chat-bubble" class="interactive-element">
+            <i data-feather="message-square"></i>
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        feather.replace();
+        
+        // Blog Card Expansion Logic
+        document.querySelectorAll('.blog-card').forEach(card => {
+            const btn = card.querySelector('.read-more-btn');
+            const excerpt = card.querySelector('.blog-excerpt');
+            const fullContent = card.querySelector('.blog-full-content');
+            
+            btn.addEventListener('click', (e) => {
+                e.stopPropagation(); // prevent clicking button from acting like clicking card for voice bot
+                const isExpanded = card.classList.contains('expanded');
+                
+                if (isExpanded) {
+                    card.classList.remove('expanded');
+                    fullContent.style.display = 'none';
+                    excerpt.style.display = 'block';
+                    btn.textContent = 'Read More';
+                } else {
+                    card.classList.add('expanded');
+                    excerpt.style.display = 'none';
+                    fullContent.style.display = 'block';
+                    btn.textContent = 'Read Less';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
